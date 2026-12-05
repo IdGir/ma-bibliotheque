@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Lexend', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.dark-theme {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+.dark-theme img {
+  filter: invert(1) hue-rotate(180deg);
+}

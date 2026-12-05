@@ -1,0 +1,842 @@
+[
+ {
+  "title": "Les tables de 2, 5 et 10",
+  "intro": "Ces trois tables ne sont pas choisies au hasard : elles prolongent exactement les comptages de 2 en 2, de 5 en 5 et de 10 en 10 pratiqués au CP. L'enfant ne découvre donc aucun résultat nouveau, il apprend seulement à les atteindre directement, sans repartir du début de la suite.",
+  "how": [
+   [
+    "La table de 2 est déjà connue",
+    "Deux fois sept, c'est le double de sept, soit quatorze."
+   ],
+   [
+    "La table de 5 se contrôle d'un coup d'œil",
+    "Tous ses résultats se terminent par zéro ou par cinq."
+   ],
+   [
+    "La table de 10 décale les chiffres",
+    "Dix fois sept donne soixante-dix : le sept devient un paquet de dix."
+   ],
+   [
+    "Dans l'autre sens",
+    "Quarante s'obtient par 5 fois 8, mais aussi par 10 fois 4."
+   ]
+  ],
+  "comps": [
+   "Sortir un produit de ces trois tables sans réfléchir",
+   "Retrouver le nombre caché dans une égalité",
+   "Voir la table de 2 comme celle des doubles",
+   "Identifier un nombre comme produit par 2, 5 ou 10"
+  ],
+  "belt": "violette",
+  "code": "VI1"
+ },
+ {
+  "title": "Additionner jusqu’à 100",
+  "intro": "Pour additionner 34 et 25 de tête, il n'y a qu'une chose à faire : traiter les dizaines d'un côté, les unités de l'autre, puis recomposer. Trente plus vingt font cinquante, quatre plus cinq font neuf, donc cinquante-neuf",
+  "how": [
+   [
+    "Deux étages séparés",
+    "34 et 25 : d'abord 30 et 20, puis 4 et 5, enfin on rassemble."
+   ],
+   [
+    "Le plus gros d'abord",
+    "On commence par les paquets de dix, c'est plus sûr."
+   ],
+   [
+    "Viser la dizaine ronde",
+    "47 et 6 : trois pour atteindre cinquante, puis trois de plus."
+   ],
+   [
+    "Estimer avant de calculer",
+    "34 et 25 doivent donner un résultat proche de soixante."
+   ]
+  ],
+  "comps": [
+   "Ajouter un paquet de dix entier",
+   "Traverser la dizaine en ajoutant un petit nombre",
+   "Réunir deux nombres de deux chiffres",
+   "Retrouver le nombre absent d'une addition"
+  ],
+  "belt": "violette",
+  "code": "VI2"
+ },
+ {
+  "title": "Soustraire jusqu’à 100",
+  "intro": "Retirer dans la centaine mobilise les mêmes découpages que l'addition, avec une contrainte de plus : le franchissement se fait à reculons. Pour 52 moins 7, on descend d'abord de deux unités jusqu'à cinquante, puis on retire les cinq restantes. L'ordre est moins naturel qu'en additionMais un chemin plus court existe souvent. Pour 62 moins 58, mesurer l'écart entre les deux nombres prend deux secondes, là où la soustraction en réclame dix. Savoir repérer les cas où compter en avant vaut mieux que reculer constitue une compétence en soi, et cet entraînement la travaille explicitement.",
+  "how": [
+   [
+    "Retirer des dizaines",
+    "67 moins 20 donne 47 : seuls les paquets changent."
+   ],
+   [
+    "Viser la dizaine ronde",
+    "52 moins 7 : deux pour descendre à cinquante, puis cinq de plus."
+   ],
+   [
+    "Avancer quand c'est plus court",
+    "Pour 62 moins 58, on compte les pas de 58 jusqu'à 62."
+   ],
+   [
+    "Contrôler par l'addition",
+    "Le résultat additionné au nombre retiré doit redonner le départ."
+   ]
+  ],
+  "comps": [
+   "Retirer un paquet de dix entier",
+   "Traverser la dizaine en sens inverse",
+   "Mesurer l'écart entre deux nombres voisins",
+   "Décider s'il vaut mieux retirer ou avancer"
+  ],
+  "belt": "violette",
+  "code": "VI3"
+ },
+ {
+  "title": "Les nombres jusqu’à 1000",
+  "intro": "Le passage à trois chiffres ajoute une unité de numération, la centaine, et confirme que la place d'un chiffre décide de sa valeur. Dans 407, le 4 vaut quatre cents et le 0 joue un rôle essentiel — celui de marquer qu'il n'y a aucune dizaine.C'est précisément ce zéro qui pose problème, parce qu'il ne se prononce pas",
+  "how": [
+   [
+    "Trois rangs",
+    "Dans 457 : quatre centaines, cinq dizaines, sept unités."
+   ],
+   [
+    "Séparer",
+    "457 s'écrit aussi 400 plus 50 plus 7."
+   ],
+   [
+    "Le zéro se voit sans s'entendre",
+    "Dans 407, aucune dizaine, et pourtant il faut l'écrire."
+   ],
+   [
+    "Comparer rang par rang",
+    "Les centaines tranchent en premier, puis les dizaines, puis les unités."
+   ]
+  ],
+  "comps": [
+   "Séparer un nombre en centaines, dizaines et unités",
+   "Reconstituer un nombre à partir de sa description",
+   "Nommer le chiffre occupant chaque rang",
+   "Comparer et entourer des nombres jusqu'à mille"
+  ],
+  "belt": "violette",
+  "code": "VI4"
+ },
+ {
+  "title": "Toutes les tables",
+  "intro": "Celles de 2, 5 et 10 viennent du CE1 ; restent 3, 4, 6, 7, 8 et 9. Parmi elles, la table de 7 est de loin la plus coûteuse : elle ne s'appuie sur aucune régularité visible, contrairement à celle de 9 dont les résultats ont toujours une somme de chiffres égale à 9.",
+  "how": [
+   [
+    "Un résultat pour deux égalités",
+    "Six fois sept et sept fois six coïncident : la moitié du travail disparaît."
+   ],
+   [
+    "Bâtir sur l'acquis",
+    "Six fois sept, c'est cinq fois sept augmenté de sept."
+   ],
+   [
+    "Doubler en chaîne",
+    "La table de 4 double celle de 2 ; celle de 8 double celle de 4."
+   ],
+   [
+    "Le raccourci de neuf",
+    "Neuf fois sept, c'est soixante-dix diminué de sept."
+   ]
+  ],
+  "comps": [
+   "Sortir instantanément un produit jusqu'à neuf fois neuf",
+   "Retrouver le facteur absent d'une égalité",
+   "Voir un nombre comme le produit de deux autres",
+   "Tirer parti de la symétrie pour réduire l'effort"
+  ],
+  "belt": "jaune",
+  "code": "J1"
+ },
+ {
+  "title": "Multiplier par 10, puis par cent",
+  "intro": "chaque chiffre change de rang, les unités deviennent des dizaines",
+  "how": [
+   [
+    "Les chiffres montent d'un cran",
+    "En multipliant par dix, les unités deviennent des dizaines."
+   ],
+   [
+    "Le rang libéré prend un zéro",
+    "Sept fois dix donne soixante-dix : plus aucune unité isolée."
+   ],
+   [
+    "Par cent, deux crans",
+    "Sept fois cent donne sept cents."
+   ],
+   [
+    "Diviser, c'est redescendre",
+    "Quatre-vingts divisé par dix redonne huit."
+   ]
+  ],
+  "comps": [
+   "Multiplier un entier par dix",
+   "Multiplier un entier par cent",
+   "Retrouver le multiplicateur employé",
+   "Diviser par dix un nombre finissant par zéro"
+  ],
+  "belt": "jaune",
+  "code": "J2"
+ },
+ {
+  "title": "Transformer un calcul pour aller plus vite",
+  "intro": "",
+  "how": [
+   [
+    "Assembler les bons nombres",
+    "37, 48 et 13 : on rapproche 37 et 13, qui font cinquante."
+   ],
+   [
+    "Ajouter neuf",
+    "On ajoute dix, puis on retire une unité."
+   ],
+   [
+    "Ajouter onze",
+    "On ajoute dix, puis une unité de plus."
+   ],
+   [
+    "Décaler la soustraction",
+    "72 moins 39 se transforme en 73 moins 40."
+   ]
+  ],
+  "comps": [
+   "Repérer deux nombres dont le total est rond",
+   "Ajouter neuf, onze, dix-neuf ou vingt et un par détour",
+   "Décaler les deux termes d'une soustraction",
+   "Réorganiser un total de trois nombres"
+  ],
+  "belt": "jaune",
+  "code": "J3"
+ },
+ {
+  "title": "Les nombres jusqu'à dix mille",
+  "intro": "Dans trois mille quatre cent soixante-douze, le chiffre des centaines vaut quatre, mais la quantité de centaines s'élève à trente-quatre : celles que contiennent les milliers comptent également. Sur un nombre à trois chiffres, les deux réponses coïncident",
+  "how": [
+   [
+    "Quatre rangs",
+    "3 472 se lit trois milliers, quatre centaines, sept dizaines, deux unités."
+   ],
+   [
+    "Séparer",
+    "3 472 s'écrit aussi 3 000 plus 400 plus 70 plus 2."
+   ],
+   [
+    "Deux questions différentes",
+    "Le chiffre des centaines de 3 472 vaut 4 ; la quantité de centaines vaut 34."
+   ],
+   [
+    "Obtenir la quantité",
+    "On efface les deux derniers chiffres."
+   ]
+  ],
+  "comps": [
+   "Séparer un nombre jusqu'à dix mille",
+   "Nommer le chiffre occupant chaque rang",
+   "Distinguer le chiffre d'un rang et la quantité de ce rang",
+   "Comparer et classer des nombres de quatre chiffres"
+  ],
+  "belt": "jaune",
+  "code": "J4"
+ },
+ {
+  "title": "Encadrer, arrondir, estimer",
+  "intro": "Encadrer, c'est placer un nombre entre deux repères ; arrondir, c'est choisir celui dont il est le plus proche. Ces deux gestes servent une seule chose, mais elle est précieuse : pouvoir dire si un résultat est plausible avant même de l'avoir calculé exactement.",
+  "how": [
+   [
+    "Entre deux dizaines",
+    "47 se loge entre quarante et cinquante."
+   ],
+   [
+    "Entre deux centaines",
+    "472 se loge entre quatre cents et cinq cents."
+   ],
+   [
+    "Retenir le plus proche",
+    "47 se rapproche davantage de cinquante que de quarante."
+   ],
+   [
+    "Le cas du cinq",
+    "Par convention, 45 bascule vers cinquante."
+   ]
+  ],
+  "comps": [
+   "Situer un nombre entre deux repères ronds",
+   "Retenir le repère le plus proche",
+   "Estimer un total avant de le calculer",
+   "Détecter un résultat invraisemblable"
+  ],
+  "belt": "jaune",
+  "code": "J5"
+ },
+ {
+  "title": "Toutes les tables",
+  "intro": "Celles de 2, 5 et 10 viennent du CE1 ; restent 3, 4, 6, 7, 8 et 9. Parmi elles, la table de 7 est de loin la plus coûteuse : elle ne s'appuie sur aucune régularité visible, contrairement à celle de 9 dont les résultats ont toujours une somme de chiffres égale à 9.",
+  "how": [
+   [
+    "Un résultat pour deux égalités",
+    "Six fois sept et sept fois six coïncident : la moitié du travail disparaît."
+   ],
+   [
+    "Bâtir sur l'acquis",
+    "Six fois sept, c'est cinq fois sept augmenté de sept."
+   ],
+   [
+    "Doubler en chaîne",
+    "La table de 4 double celle de 2 ; celle de 8 double celle de 4."
+   ],
+   [
+    "Le raccourci de neuf",
+    "Neuf fois sept, c'est soixante-dix diminué de sept."
+   ]
+  ],
+  "comps": [
+   "Sortir instantanément un produit jusqu'à neuf fois neuf",
+   "Retrouver le facteur absent d'une égalité",
+   "Voir un nombre comme le produit de deux autres",
+   "Tirer parti de la symétrie pour réduire l'effort"
+  ],
+  "belt": "rouge",
+  "code": "R1"
+ },
+ {
+  "title": "Multiplier et diviser par 10, 100, 1000",
+  "intro": "Multiplier par 10, 100 ou 1 000, c'est faire changer chaque chiffre de rang : d'un cran, de deux, de troisL'entraînement travaille les deux sens, car les conversions d'unités reposent constamment sur l'aller-retour entre multiplication et division.",
+  "how": [
+   [
+    "Compter les crans",
+    "Un cran pour dix, deux pour cent, trois pour mille."
+   ],
+   [
+    "Les rangs libérés prennent un zéro",
+    "Sept fois cent donne sept cents : ni dizaines ni unités isolées."
+   ],
+   [
+    "Partager, c'est redescendre",
+    "Cinq mille partagé par cent redonne cinquante."
+   ],
+   [
+    "Chaîner",
+    "Deux multiplications par dix reviennent à une seule par cent."
+   ]
+  ],
+  "comps": [
+   "Multiplier un entier par dix, cent ou mille",
+   "Partager un nombre terminé par des zéros",
+   "Identifier le multiplicateur employé",
+   "Chaîner deux multiplications successives"
+  ],
+  "belt": "rouge",
+  "code": "R2"
+ },
+ {
+  "title": "Diviser : partager et grouper",
+  "intro": "Partager vingt-quatre billes entre quatre enfants, ou constituer des paquets de quatre avec vingt-quatre billes : le calcul est identique, la situation mentale ne l'est pas du tout. Dans un cas on cherche la taille d'une part, dans l'autre le nombre de parts",
+  "how": [
+   [
+    "Le facteur absent",
+    "42 partagé par 6 revient à chercher ce qui multiplie 6 pour donner 42."
+   ],
+   [
+    "Répartir",
+    "Vingt-quatre billes pour quatre enfants : six chacun."
+   ],
+   [
+    "Regrouper",
+    "Combien de paquets de quatre dans vingt-quatre ? Six paquets."
+   ],
+   [
+    "Un reste toujours plus petit",
+    "Dix-sept partagé par cinq donne trois, et il en reste deux."
+   ]
+  ],
+  "comps": [
+   "Traiter une division qui tombe juste",
+   "Répartir une collection en parts égales",
+   "Annoncer un quotient accompagné de son reste",
+   "Faire le lien avec la multiplication"
+  ],
+  "belt": "rouge",
+  "code": "R3"
+ },
+ {
+  "title": "Découvrir les fractions",
+  "intro": "Une fraction dit deux choses à la fois : en combien de parts égales on a coupé l'unité, et combien de ces parts on garde. Le dénominateur nomme la part — quart, tiers, cinquième — tandis que le numérateur la compte.",
+  "how": [
+   [
+    "Nommer",
+    "Trois quarts : l'unité est coupée en quatre, on en garde trois."
+   ],
+   [
+    "Prendre une part",
+    "Le quart de vingt : on partage par quatre, ce qui donne cinq."
+   ],
+   [
+    "Prendre plusieurs parts",
+    "Trois quarts de vingt : un quart vaut cinq, donc trois quarts valent quinze."
+   ],
+   [
+    "Sur la ligne",
+    "Entre zéro et un, on découpe autant de fois que l'indique le nombre du bas."
+   ]
+  ],
+  "comps": [
+   "Nommer correctement une fraction",
+   "Prendre une part d'une collection",
+   "Placer une fraction sur une ligne graduée",
+   "Situer une fraction par rapport à l'unité"
+  ],
+  "belt": "rouge",
+  "code": "R4"
+ },
+ {
+  "title": "Multiplier par 20, 300 et au-delà",
+  "intro": "Calculer 30 × 40 ne demande que deux choses : savoir que 3 × 4 font 12, et compter les zéros. L'entraînement décompose l'opération en deux gestes distincts, et c'est volontaire : on annonce d'abord le produit des chiffres significatifs, puis seulement le nombre de zéros",
+  "how": [
+   [
+    "Deux gestes distincts",
+    "30 fois 40 : d'abord 3 fois 4, ensuite les deux zéros, soit 1 200."
+   ],
+   [
+    "Par vingt",
+    "Cela revient à doubler, puis à multiplier par dix."
+   ],
+   [
+    "Par cinquante",
+    "Plus rapide : multiplier par cent, puis partager en deux."
+   ],
+   [
+    "Estimer d'abord",
+    "30 fois 40 doit tourner autour du millier, ni de la centaine ni de la dizaine de milliers."
+   ]
+  ],
+  "comps": [
+   "Multiplier deux paquets de dix entre eux",
+   "Multiplier par vingt, trente, trois cents",
+   "Retrouver le multiplicateur absent",
+   "Vérifier la vraisemblance du résultat"
+  ],
+  "belt": "orange",
+  "code": "O1"
+ },
+ {
+  "title": "Compléter à 100, à 1000 et à l'unité",
+  "intro": "Le complément à 1 000 fonctionne exactement comme celui à 100, avec un rang de plus. Pour 472, les rangs intermédiaires se complètent à 9 et le dernier à 10 : 4 et 5 font 9, 7 et 2 font 9, 2 et 8 font 10, donc 528",
+  "how": [
+   [
+    "Neuf partout, dix à la fin",
+    "Pour 472 : 4 vers 5, 7 vers 2, 2 vers 8, d'où 528."
+   ],
+   [
+    "Contrôler",
+    "472 et 528 doivent totaliser exactement mille."
+   ],
+   [
+    "Atteindre la centaine suivante",
+    "472 plus 28 donne cinq cents."
+   ],
+   [
+    "Un rang plus loin",
+    "0,37 et 0,63 se rejoignent à un : même règle, autres rangs."
+   ]
+  ],
+  "comps": [
+   "Compléter un nombre de deux chiffres jusqu'à cent",
+   "Compléter un nombre de trois chiffres jusqu'à mille",
+   "Atteindre la centaine ou le millier juste au-dessus",
+   "Compléter un nombre à virgule jusqu'à l'unité"
+  ],
+  "belt": "orange",
+  "code": "O2"
+ },
+ {
+  "title": "Reconnaître les multiples de 2, 3, 5 et 9",
+  "intro": "Un nombre est divisible par 2 s'il se termine par un chiffre pair, par 5 s'il finit par 0 ou 5, par 10 s'il finit par 0. Ces trois-là se lisent d'un coup d'œil. Le critère de 3, lui, demande d'additionner les chiffres — c'est le seul qui coûte quelque chose, et c'est celui qui mérite d'être isolé.",
+  "how": [
+   [
+    "Par deux",
+    "La terminaison est 0, 2, 4, 6 ou 8."
+   ],
+   [
+    "Par cinq et par dix",
+    "Terminaison en 0 ou 5 pour cinq ; uniquement 0 pour dix."
+   ],
+   [
+    "Par trois",
+    "Le total des chiffres est lui-même un multiple de trois."
+   ],
+   [
+    "Par neuf",
+    "Le total des chiffres est lui-même un multiple de neuf."
+   ]
+  ],
+  "comps": [
+   "Repérer un multiple de deux, cinq ou dix",
+   "Appliquer le critère qui concerne trois",
+   "Appliquer celui qui concerne neuf",
+   "Proposer un diviseur d'un nombre donné"
+  ],
+  "belt": "orange",
+  "code": "O3"
+ },
+ {
+  "title": "Quotient et reste",
+  "intro": "La division euclidienne répond à deux questions à la fois : combien de fois un nombre tient-il dans un autre, et que reste-t-il ? Deux résultats sont donc attendus, reliés par une égalité qui définit l'opération : dividende égale diviseur fois quotient plus reste. le reste doit rester strictement inférieur au diviseur,",
+  "how": [
+   [
+    "Viser le plus grand multiple",
+    "Pour 47 partagé par 6, le plus grand multiple de six sous 47 est 42."
+   ],
+   [
+    "Le reste est l'écart",
+    "47 moins 42 donne cinq : quotient sept, reste cinq."
+   ],
+   [
+    "Contrôler le reste",
+    "Il doit rester strictement inférieur au nombre de parts."
+   ],
+   [
+    "Vérifier",
+    "Six fois sept plus cinq redonne bien quarante-sept."
+   ]
+  ],
+  "comps": [
+   "Obtenir un quotient accompagné de son reste",
+   "Contrôler une division par la multiplication",
+   "Situer un nombre entre deux multiples",
+   "Résoudre un partage qui ne tombe pas juste"
+  ],
+  "belt": "orange",
+  "code": "O4"
+ },
+ {
+  "title": "Arrondir, compenser, décomposer",
+  "intro": "un calcul peut être remplacé par un autre tant que le résultat reste identique. Ajouter 99 revient à ajouter cent puis à retirer une unité ; multiplier par vingt-cinq revient à multiplier par cent puis à partager en quatre.La plus surprenante consiste à doubler un facteur en partageant l'autre : 35 fois 4 devient 70 fois 2, soit cent quarante.",
+  "how": [
+   [
+    "Rapprocher",
+    "125, 78 et 75 : on rapproche 125 et 75, qui totalisent deux cents."
+   ],
+   [
+    "Arrondir puis rectifier",
+    "347 plus 99 devient 347 plus 100, moins une unité."
+   ],
+   [
+    "Décaler",
+    "512 moins 298 se transforme en 514 moins 300."
+   ],
+   [
+    "Échanger",
+    "35 fois 4 devient 70 fois 2, soit cent quarante."
+   ]
+  ],
+  "comps": [
+   "Rapprocher des nombres dont le total est rond",
+   "Ajouter ou retirer 98, 99, 101, 102 par détour",
+   "Décaler les deux termes d'une soustraction",
+   "Doubler un facteur en partageant l'autre"
+  ],
+  "belt": "marron",
+  "code": "M1"
+ },
+ {
+  "title": "Décimaux : multiplier et diviser par 10, 100, 1000",
+  "intro": "L'énoncé correct porte sur le rang occupé par chaque chiffre : les dixièmes accèdent au rang des unités, les unités à celui des dizaines. La virgule semble bouger, mais il ne s'agit que d'une impression visuelle",
+  "how": [
+   [
+    "Les chiffres montent d'un cran",
+    "Multiplier par dix transforme les dixièmes en unités."
+   ],
+   [
+    "La virgule paraît glisser",
+    "2,5 multiplié par dix donne 25 : elle avance d'un cran vers la droite."
+   ],
+   [
+    "Partager fait redescendre",
+    "37 partagé par cent donne 0,37."
+   ],
+   [
+    "Compléter par des zéros",
+    "2,5 multiplié par mille donne 2 500 : les rangs vides prennent un zéro."
+   ]
+  ],
+  "comps": [
+   "Multiplier un nombre à virgule par dix, cent ou mille",
+   "Le partager par dix, cent ou mille",
+   "Identifier le multiplicateur employé",
+   "Faire le lien avec les changements d'unité"
+  ],
+  "belt": "marron",
+  "code": "M2"
+ },
+ {
+  "title": "Ranger des nombres à virgule",
+  "intro": "la partie décimale se compare rang par rang, dixièmes d'abord",
+  "how": [
+   [
+    "La partie entière tranche",
+    "Si elle diffère, c'est fini : 3,1 dépasse 2,9."
+   ],
+   [
+    "Puis les dixièmes",
+    "2,4 dépasse 2,15 car quatre dixièmes valent plus qu'un dixième."
+   ],
+   [
+    "Égaliser les écritures",
+    "On écrit 2,40 et 2,15 : la comparaison saute aux yeux."
+   ],
+   [
+    "Glisser entre deux",
+    "Entre 2,3 et 2,4, on descend d'un rang : 2,35 convient."
+   ]
+  ],
+  "comps": [
+   "Trancher entre deux nombres à virgule",
+   "Situer un nombre à virgule entre deux entiers",
+   "Glisser un nombre entre deux autres",
+   "Classer plusieurs nombres à virgule"
+  ],
+  "belt": "marron",
+  "code": "M3"
+ },
+ {
+  "title": "Prendre une part d'une quantité",
+  "intro": "Au CM1, la fraction cesse d'être une part de gâteau pour devenir un nombre qu'on peut situer entre deux entiers. Décomposer sept tiers en « deux plus un tiers » est le geste qui marque ce passage : la fraction prend une place sur la droite numérique, quelque part entre 2 et 3.Les dénominateurs restent ceux du programme — 2, 3, 4, 5 et 10 -  afin que tout se calcule de tête et que la difficulté porte sur la notion, non sur la division.",
+  "how": [
+   [
+    "Prendre une part",
+    "Trois quarts de vingt : un quart vaut cinq, donc trois quarts valent quinze."
+   ],
+   [
+    "Séparer",
+    "Sept tiers, c'est six tiers plus un tiers, soit deux et un tiers."
+   ],
+   [
+    "Écritures équivalentes",
+    "Deux quarts, c'est un demi : on partage les deux termes par deux."
+   ],
+   [
+    "Situer",
+    "Une fraction dépasse l'unité quand le nombre du haut dépasse celui du bas."
+   ]
+  ],
+  "comps": [
+   "Prendre une part d'une collection",
+   "Séparer une fraction en entier et reste",
+   "Repérer deux écritures d'une même fraction",
+   "Situer une fraction par rapport à l'unité"
+  ],
+  "belt": "marron",
+  "code": "M4"
+ },
+ {
+  "title": "Multiplier en passant par 10 ou par 100",
+  "intro": "Certains facteurs se prêtent à un raccourci bien plus rapide que la multiplication directe. Multiplier par 9, c'est multiplier par 10 puis retirer une fois le nombre. Multiplier par 25, c'est multiplier par 100 puis diviser par 4. Le calcul effectué n'est plus celui de l'énoncé, mais le résultat est le même.",
+  "how": [
+   [
+    "Par neuf",
+    "Neuf fois quarante-sept, c'est quatre cent soixante-dix moins quarante-sept."
+   ],
+   [
+    "Par onze",
+    "Onze fois quarante-sept, c'est quatre cent soixante-dix plus quarante-sept."
+   ],
+   [
+    "Par cinq",
+    "Cinq fois quarante-sept, c'est quatre cent soixante-dix partagé en deux."
+   ],
+   [
+    "Par vingt-cinq et cinquante",
+    "On passe par cent, puis on partage par quatre ou par deux."
+   ]
+  ],
+  "comps": [
+   "Multiplier par neuf et par onze en passant par dix",
+   "Multiplier par cinq en passant par dix",
+   "Multiplier par vingt-cinq et par cinquante en passant par cent",
+   "Multiplier par 0,5 et 0,25 en partageant"
+  ],
+  "belt": "verte",
+  "code": "VE1"
+ },
+ {
+  "title": "Multiplier un nombre à virgule",
+  "intro": "Pour calculer 2,4 fois 3, aucune technique nouvelle n'est requise : on calcule 24 fois 3, ce qui donne 72, puis on replace la virgule. L'estimation, elle, permet de contrôler. Puisque 2,4 se situe près de 2, le résultat doit se situer près de 6 : c'est donc 7,2, et ni 72 ni 0,72.",
+  "how": [
+   [
+    "Écarter la virgule",
+    "Pour 2,4 fois 3, on calcule d'abord 24 fois 3, soit 72."
+   ],
+   [
+    "La replacer par le raisonnement",
+    "2,4 avoisine 2, donc le résultat avoisine 6 : c'est 7,2."
+   ],
+   [
+    "Par 0,5",
+    "0,5 fois 18, c'est la moitié de dix-huit, soit neuf."
+   ],
+   [
+    "Par 1,5",
+    "1,5 fois 18, c'est dix-huit augmenté de neuf, soit vingt-sept."
+   ]
+  ],
+  "comps": [
+   "Multiplier un nombre à virgule par un entier",
+   "Situer la virgule grâce à l'ordre de grandeur",
+   "Traiter les facteurs 0,5 et 1,5",
+   "Annoncer un résultat approché avant le calcul exact"
+  ],
+  "belt": "verte",
+  "code": "VE2"
+ },
+ {
+  "title": "Additions et soustractions à virgule",
+  "intro": "compléter par des zéros pour que les deux écritures aient le même nombre de décimales. 2,50 + 0,75 devient alors une addition ordinaire.",
+  "how": [
+   [
+    "Rang par rang",
+    "2,5 et 0,75 : deux d'un côté, puis cinquante centièmes et soixante-quinze, soit 3,25."
+   ],
+   [
+    "Égaliser les écritures",
+    "On écrit 2,50 pour que les deux nombres aient autant de décimales."
+   ],
+   [
+    "Rapprocher",
+    "1,25 ; 3,4 et 0,75 : on réunit 1,25 et 0,75, qui donnent deux."
+   ],
+   [
+    "Retirer en avançant",
+    "Cinq moins 2,8 : de 2,8 à 3 il y a 0,2, puis deux jusqu'à cinq."
+   ]
+  ],
+  "comps": [
+   "Réunir deux nombres à virgule sans poser l'opération",
+   "Retirer un nombre à virgule d'un entier",
+   "Compléter jusqu'à l'unité ou la dizaine",
+   "Rapprocher des nombres dont le total est rond"
+  ],
+  "belt": "verte",
+  "code": "VE3"
+ },
+ {
+  "title": "Chiffre du rang, ou nombre du rang ?",
+  "intro": "« Quel est le chiffre des centaines ? » et « combien y a-t-il de centaines ? » sont deux questions différentes. Dans 3 472, la première appelle 4, la seconde 34 : il faut compter aussi les centaines cachées dans les milliers. C'est cette compétence exacte qui fonde les conversions d'unités, et c'est elle qui sépare les élèves qui convertissent en comprenant de ceux qui appliquent un tableau",
+  "how": [
+   [
+    "Le chiffre",
+    "Un seul, celui qui occupe la place demandée."
+   ],
+   [
+    "La quantité",
+    "Elle dénombre tout ce qui se trouve à ce rang et au-dessus."
+   ],
+   [
+    "Sur un entier",
+    "Pour les centaines de 3 472, on efface les deux derniers chiffres : 34."
+   ],
+   [
+    "Sur un nombre à virgule",
+    "Pour les dixièmes de 12,45, on multiplie par dix : 124."
+   ]
+  ],
+  "comps": [
+   "Nommer le chiffre occupant un rang donné",
+   "Dénombrer les unités d'un rang",
+   "Séparer nettement les deux questions",
+   "Relier le nombre de dixièmes à la multiplication par dix"
+  ],
+  "belt": "verte",
+  "code": "VE4"
+ },
+ {
+  "title": "Diviser avec ou sans reste",
+  "intro": "Douze bonbons pour cinq enfants, ou douze euros pour cinq personnes ? Le calcul est identique, la réponse ne l'est pas. Dans le premier cas, on donne deux bonbons à chacun et il en reste deux ; dans le second, chacun reçoit 2,40 €. Un bonbon ne se coupe pas, un euro se divise",
+  "how": [
+   [
+    "Par cinq",
+    "On partage par dix puis on double : 85 donne 8,5 puis 17."
+   ],
+   [
+    "Par quatre",
+    "On partage deux fois en deux : 92 donne 46 puis 23."
+   ],
+   [
+    "Poursuivre",
+    "Neuf partagé par deux donne 4,5 : le partage continue après l'unité."
+   ],
+   [
+    "Quand s'arrêter",
+    "Des objets qu'on ne peut pas couper imposent un reste."
+   ]
+  ],
+  "comps": [
+   "Obtenir un quotient accompagné d'un reste",
+   "Poursuivre un partage au-delà de l'unité",
+   "Partager rapidement par deux, quatre et cinq",
+   "Situer un quotient entre deux entiers"
+  ],
+  "belt": "verte",
+  "code": "VE5"
+ },
+ {
+  "title": "Les pourcentages de tête",
+  "intro": "Un pourcentage n'est rien d'autre qu'une fraction de dénominateur cent. Cinquante pour cent, c'est la moitié ; vingt-cinq pour cent, le quart ; dix pour cent, le dixième. Traduit ainsi, le calcul devient accessible de tête dès le CM2, sans aucune technique nouvelle. out se déduit ensuite de 10 %. Trente pour cent, c'est trois fois dix pour cent. Quinze pour cent, c'est dix plus cinq",
+  "how": [
+   [
+    "Cinquante pour cent",
+    "C'est la moitié : cinquante pour cent de quatre-vingts font quarante."
+   ],
+   [
+    "Vingt-cinq pour cent",
+    "C'est le quart : vingt pour quatre-vingts."
+   ],
+   [
+    "Dix pour cent",
+    "C'est le dixième : huit pour quatre-vingts."
+   ],
+   [
+    "Reconstituer",
+    "Trente pour cent valent trois fois dix pour cent ; quinze pour cent valent dix plus cinq."
+   ]
+  ],
+  "comps": [
+   "Prendre 10 %, 25 %, 50 % ou 75 % d'une quantité",
+   "Reconstituer un pourcentage à partir de 10 %",
+   "Calculer un prix après remise",
+   "Relier un pourcentage à sa fraction"
+  ],
+  "belt": "verte",
+  "code": "VE6"
+ },
+ {
+  "title": "Millions, milliards et classes de trois chiffres",
+  "intro": "Passé dix mille, les chiffres se regroupent par tranches de trois : unités, milliers, millions, milliards. Chaque tranche reprend les trois mêmes positions, ce qui rend la lecture parfaitement régulière",
+  "how": [
+   [
+    "Grouper par trois",
+    "On regroupe depuis la droite : 12 345 678."
+   ],
+   [
+    "Trois rangs par tranche",
+    "Unités, dizaines, centaines se répètent dans chaque tranche."
+   ],
+   [
+    "Dénombrer les milliers",
+    "Dans 3 472 891, on en compte trois mille quatre cent soixante-douze."
+   ],
+   [
+    "Comparer",
+    "D'abord la longueur du nombre, ensuite tranche par tranche."
+   ]
+  ],
+  "comps": [
+   "Lire et écrire jusqu'au milliard",
+   "Séparer un grand nombre par tranches",
+   "Dénombrer les milliers ou les millions",
+   "Comparer et classer de grands nombres"
+  ],
+  "belt": "verte",
+  "code": "VE7"
+ }
+]

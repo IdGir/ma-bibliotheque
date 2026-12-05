@@ -1,0 +1,16 @@
+{
+  "id": "ceintures-app",
+  "nom": "Ceintures de calcul mental",
+  "icone": "🥋",
+  "resume": "Tests (papier QR + Chromebook hors ligne), correction scan et suivi CP→CM2.",
+  "geste": "evaluer",
+  "public": "mixte",
+  "matieres": ["Mathématiques"],
+  "en_ligne": "https://idgir.github.io/ma-bibliotheque/",
+  "lancement": {
+    "type": "vite",
+    "port": 5173
+  },
+  "autonome": "PWA statique (dist/) publiable sur GitHub Pages ou utilisable hors ligne.",
+  "livrables": ["dist"]
+}
