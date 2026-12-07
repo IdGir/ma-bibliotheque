@@ -8,9 +8,15 @@
   "matieres": ["Mathématiques"],
   "en_ligne": "https://idgir.github.io/ma-bibliotheque/",
   "lancement": {
-    "type": "vite",
-    "port": 5173
+    "type": "statique",
+    "dossier": "dist",
+    "port": 8094,
+    "page": "index.html",
+    "page_eleve": "eleve.html"
   },
+  "liens": [
+    { "nom": "Espace élève (Chromebook)", "chemin": "eleve.html" }
+  ],
   "autonome": "PWA statique (dist/) publiable sur GitHub Pages ou utilisable hors ligne.",
   "livrables": ["dist"]
 }
